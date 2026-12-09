@@ -2,7 +2,7 @@
 
 # =========================================
 #   LINUX SECURITY AUDIT TOOL
-#   Author: kshah
+#   Author: Shahzar Khan
 #   GitHub: github.com/yourusername
 #   Description: Automated security audit
 # =========================================
